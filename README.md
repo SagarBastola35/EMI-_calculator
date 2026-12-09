@@ -39,3 +39,4 @@ Errors appear on blur or once the field is non-empty.
 ```bash
 npm install
 npm run dev      # http://localhost:5173
+Vercel deployed link:- https://emi-calculator-vrnh.vercel.app
